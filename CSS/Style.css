@@ -1,0 +1,70 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: #ced2dc;
+}
+
+a{
+  text-decoration: none;
+  color: black;
+}
+
+.container{
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.box{
+  display: flex;
+  flex-wrap: wrap;
+  
+  
+}
+
+.heading{
+  text-align: center;
+  margin: 15px;
+  line-height: 30px;
+}
+
+.card{
+  width: 250px;
+  height: 400px;
+  background-color: #fff;
+  border-radius: 15px;
+  margin: 10px;
+
+}
+
+.img{
+  padding: 20px;
+}
+
+.img img{
+  width: 100%;
+}
+
+.info{
+  padding: 20px;
+}
+
+.info h4{
+  padding: 10px 0;
+  color: orangered;
+}
+
+.info span{
+  font-size: 10px;
+  color: grey;
+  text-decoration: line-through;
+}
+
+.info p:hover{
+  color: orange;
+  text-decoration: underline;
+}
+
